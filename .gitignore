@@ -1,0 +1,16 @@
+﻿# dependencias
+backend/node_modules/
+frontend/node_modules/
+
+# builds y cachés
+backend/dist/
+frontend/dist/
+frontend/.angular/
+frontend/.vite/
+
+# env
+**/.env
+
+# sistema
+.DS_Store
+Thumbs.db
